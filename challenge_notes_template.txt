@@ -1,0 +1,9 @@
+Zippy Used Autos Midterm Challenge Notes
+
+One challenge I faced during this project was organizing the app into the MVC pattern while also making sure each admin page handled only one job. At first, it was tempting to put everything into one file, but that made the code harder to manage. Separating the controllers, models, and views made the project much cleaner and easier to debug.
+
+Another challenge was building the sort and filter features without combining all filters together. I had to make sure only one category filter was active at a time, while still keeping the default sort and display rules correct. Testing the dropdown behavior carefully helped me make sure the correct vehicles were shown.
+
+I also spent time making sure the admin backend worked properly. Deleting makes, types, or classes can cause errors if vehicles are still using them, so I had to account for foreign key relationships in the database. This made the project stronger because it protected the data from accidental mistakes.
+
+Finally, I worked on the layout so the project stayed readable on smaller screens. Using flexible tables, spacing, and simple responsive CSS helped the application look cleaner and meet the responsive design requirement.

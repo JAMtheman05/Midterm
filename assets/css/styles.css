@@ -1,0 +1,150 @@
+:root {
+    --blue: #164e63;
+    --accent: #0f766e;
+    --light: #f8fafc;
+    --border: #d1d5db;
+    --danger: #b91c1c;
+    --text: #111827;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef2f7;
+    color: var(--text);
+}
+
+.site-header,
+.site-footer {
+    background: var(--blue);
+    color: white;
+}
+
+.site-header {
+    padding: 1.25rem 0;
+}
+
+.site-footer {
+    margin-top: 2rem;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    background: rgba(255,255,255,0.15);
+    padding: 0.55rem 0.8rem;
+    border-radius: 0.5rem;
+}
+
+.card {
+    background: white;
+    border-radius: 0.9rem;
+    padding: 1rem;
+    margin-top: 1.25rem;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.filters,
+.stacked-form {
+    display: grid;
+    gap: 1rem;
+}
+
+.filters {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    align-items: end;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+label {
+    font-weight: 700;
+}
+
+input,
+select,
+button,
+.button {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 0.65rem;
+    font: inherit;
+}
+
+button,
+.button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+.button-secondary {
+    background: #475569;
+}
+
+.danger {
+    background: var(--danger);
+}
+
+.button-row {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 0.85rem;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    background: #f8fafc;
+}
+
+.error {
+    color: var(--danger);
+    font-weight: 700;
+}
+
+@media (max-width: 640px) {
+    .button-row {
+        flex-direction: column;
+    }
+}
